@@ -1,5 +1,6 @@
-from django.urls import path, include
+from django.urls import include, path
 
 urlpatterns = [
-    path('api/', include('users.urls')),
+    path("api/users/", include("users.urls")),
+    path("api/boards/", include("boards.urls")),
 ]
